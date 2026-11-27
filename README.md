@@ -1,6 +1,6 @@
 # newNginx
 
-用一个 Bash 脚本在全新服务器上安装 Nginx 和 3x-ui。默认只需一个域名和一张证书。浏览器通过 HTTPS 443 访问时钟首页，两条 VLESS 节点分别使用 TCP 443（REALITY + Vision）和 UDP 443（XHTTP + HTTP/3）。管理面板使用同一域名下的独立 HTTPS 高位端口。
+用一个 Bash 脚本在全新服务器上安装 Nginx 和 3x-ui。默认只需一个域名和一张证书。浏览器通过 HTTPS 443 访问 City Atlas 城市导航页，两条 VLESS 节点分别使用 TCP 443（REALITY + Vision）和 UDP 443（XHTTP + HTTP/3）。管理面板使用同一域名下的独立 HTTPS 高位端口。
 
 ## 安装前
 
@@ -52,14 +52,16 @@ bash install-xui-dual443.sh \
 
 ### 首页地区
 
-| 地区 | 主时钟 | 页面语言 | 配色 |
-| --- | --- | --- | --- |
-| `US` 美国 | 纽约 | 英语 | 米色、深蓝、砖红 |
-| `JP` 日本 | 东京 | 日语 | 暖白、炭灰、暗红 |
-| `HK` 香港 | 香港 | 香港繁体中文 | 浅绿、墨绿、翡翠绿 |
-| `DE` 德国 | 柏林 | 德语 | 淡黄、炭黑、橄榄色 |
-| `TW` 台湾 | 台北 | 台湾繁体中文 | 浅杏色、深紫、赤褐色 |
-| `SG` 新加坡 | 新加坡 | 英语或繁体中文 | 浅蓝、深蓝、钢蓝 |
+每个地区首页收录 12 个当地网站。可通过快捷入口、交通出行、公共服务、文化和新闻分类浏览，也可按站名、域名或简介搜索。点击书签可将网站收藏到当前浏览器。页面包含地区全景图，图片、样式和脚本都嵌入一个 HTML 文件。
+
+| 地区 | 页面语言 | 收录示例 |
+| --- | --- | --- |
+| `US` 纽约 | 英语 | MTA、NYC311、大都会艺术博物馆 |
+| `JP` 东京 | 日语 | 东京地铁、气象厅、东京国立博物馆 |
+| `HK` 香港 | 香港繁体中文 | 港铁、香港天文台、M+ |
+| `DE` 柏林 | 德语 | BVG、柏林市政服务、柏林爱乐 |
+| `TW` 台北 | 台湾繁体中文 | 台铁、中央气象署、国家两厅院 |
+| `SG` 新加坡 | 英语或繁体中文 | 陆交局、LifeSG、滨海艺术中心 |
 
 页面地区和语言只控制公开站点展示。两个客户端链接始终使用 `--domain` 指定的主机名和端口 `443`。可用 `bash install-xui-dual443.sh --help` 查看全部参数。
 
@@ -67,6 +69,16 @@ bash install-xui-dual443.sh \
 
 首次安装会随机生成面板用户名、密码和访问路径，并保存这些凭据与选定的面板端口。以 root 查看运行目录中的 `xui.log`（权限 `0600`），可取得面板的完整 HTTPS 地址、端口、用户名、密码、API Token 和两个可导入的客户端链接。请将文件保存在私有位置，避免随工单、截图或代码提交分享。
 
-同一服务器继续安装时，在原私有目录重新运行 `bash install-xui-dual443.sh` 即可。脚本会沿用已保存的域名、端口和用户名。如需切换到新加坡繁体中文首页，可运行 `bash install-xui-dual443.sh --region SG --sg-lang zh-Hant`。手工修改过的 `/var/www/xui-dual443/index.html` 会保留。用浏览器访问 `https://站点域名/` 可查看首页，面板请打开日志里的完整地址。
+同一服务器继续安装时，在原私有目录重新运行 `bash install-xui-dual443.sh` 即可。脚本会沿用已保存的域名、端口和用户名。用浏览器访问 `https://站点域名/` 可查看首页，面板请打开日志里的完整地址。
+
+**已安装的服务器升级首页**可在原私有目录下载新版脚本，然后运行 `--page-only`。它使用已保存的地区，可以在线替换旧时钟页，手工修改过的 `/var/www/xui-dual443/index.html` 会保留。
+
+```bash
+cd /root/newnginx-install
+curl -fL --retry 3 https://raw.githubusercontent.com/liuli9914-bitch/newNginx/main/install-xui-dual443.sh -o install-xui-dual443.sh
+bash install-xui-dual443.sh --page-only
+```
+
+切换到新加坡繁体中文版可运行 `bash install-xui-dual443.sh --page-only --region SG --sg-lang zh-Hant`。维护模板时，修改 `pages/` 下的 HTML、样式、脚本或地区数据，再运行 `python3 scripts/bundle-pages.py` 将修改打包到单文件安装器。使用 `python3 pages/render.py DE - berlin.html` 可以在本地预览德语页。
 
 证书通过 Certbot 的 HTTP-01 验证签发，`certbot.timer` 负责续期。续期成功后，部署钩子会让 Nginx 和 3x-ui 加载新证书。可运行 `systemctl list-timers certbot.timer` 查看下次检查时间。

@@ -1,0 +1,156 @@
+{
+  "US": {
+    "transit": [
+      ["MTA", "Plan subway trips and check for service changes", "https://www.mta.info/"],
+      ["NYC Ferry", "Find ferry departures, routes and waterfront stops", "https://www.ferry.nyc/"],
+      ["Citi Bike", "Find a bike and compare ride passes", "https://citibikenyc.com/"]
+    ],
+    "public": [
+      ["NYC311", "Report neighborhood problems and track service requests", "https://portal.311.nyc.gov/"],
+      ["NYC Sanitation", "Look up trash, recycling and compost collection days", "https://www.nyc.gov/site/dsny/index.page"],
+      ["National Weather Service", "Check New York forecasts and local weather alerts", "https://www.weather.gov/okx/"]
+    ],
+    "culture": [
+      ["The Met", "Browse exhibitions and reserve museum tickets", "https://www.metmuseum.org/"],
+      ["Lincoln Center", "Find upcoming concerts, dance performances and film screenings", "https://www.lincolncenter.org/lincoln-center-at-home/calendar"],
+      ["MoMA", "Explore modern art exhibitions and the museum collection", "https://www.moma.org/"]
+    ],
+    "news": [
+      ["WNYC", "Listen to New York headlines and local radio shows", "https://wnyc.org/home"],
+      ["amNewYork", "Read citywide transit, politics and sports coverage", "https://www.amny.com/"],
+      ["Queens Daily Eagle", "Follow Queens court cases and borough politics", "https://queenseagle.com/"]
+    ]
+  },
+  "JP": {
+    "transit": [
+      ["東京メトロ", "地下鉄の乗換経路・運賃・運行状況を調べる", "https://www.tokyometro.jp/index.html"],
+      ["東京都交通局", "都営地下鉄や都バスの路線・時刻表を確認", "https://www.kotsu.metro.tokyo.jp/"],
+      ["JR東日本", "山手線や中央線の運行情報・時刻表を確認", "https://www.jreast.co.jp/"]
+    ],
+    "public": [
+      ["気象庁", "東京地方や伊豆諸島の天気・降水確率を確認", "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=130000"],
+      ["東京都防災ホームページ", "災害時の避難情報や日頃の備えを確認", "https://www.bousai.metro.tokyo.lg.jp/"],
+      ["東京都公園協会", "近くの都立公園や庭園の施設・催しを探す", "https://www.tokyo-park.or.jp/"]
+    ],
+    "culture": [
+      ["東京国立博物館", "日本・アジアの美術や考古資料の展示を探す", "https://www.tnm.jp/?lang=ja"],
+      ["東京都美術館", "上野公園で開かれる展覧会や講座を探す", "https://www.tobikan.jp/"],
+      ["東京芸術劇場", "池袋の演劇・コンサートの公演日程を確認", "https://www.geigeki.jp/"]
+    ],
+    "news": [
+      ["シブヤ経済新聞", "渋谷界隈の再開発や新店舗のニュースを読む", "https://www.shibukei.com/"],
+      ["銀座経済新聞", "銀座の飲食店や百貨店の催しをチェック", "https://ginza.keizai.biz/"],
+      ["ニッポンドットコム", "日本の政治・経済・文化の解説記事を読む", "https://www.nippon.com/ja/"]
+    ]
+  },
+  "HK": {
+    "transit": [
+      ["港鐵行程指南", "查車費、轉車站及頭尾班車時間", "https://www.mtr.com.hk/ch/customer/jp/index.php"],
+      ["九巴路線搜尋", "按巴士號碼或起點終點搜尋路線", "https://search.kmb.hk/KMBWebSite/"],
+      ["香港電車", "查看港島電車車費及各總站頭尾班車", "https://www.hktramways.com/tc/schedules-fares/"]
+    ],
+    "public": [
+      ["香港天文台", "查看分區天氣、九天預報及風暴消息", "https://www.hko.gov.hk/tc/index.html"],
+      ["入境事務處", "網上申請特區護照及預約申領身份證", "https://www.immd.gov.hk/hkt/index.html"],
+      ["1823", "查詢政府服務、提交投訴及跟進個案", "https://www.1823.gov.hk/tc"]
+    ],
+    "culture": [
+      ["香港公共圖書館", "搜尋館藏、預約書籍及網上續借", "https://www.hkpl.gov.hk/tc/index.html"],
+      ["M+", "查看西九展覽、放映節目及入場門票", "https://www.mplus.org.hk/tc/"],
+      ["香港電影資料館", "查閱經典港片放映場次及展覽日期", "https://www.filmarchive.gov.hk/tc/web/hkfa/pe.html"]
+    ],
+    "news": [
+      ["香港電台新聞", "收聽新聞簡報及重溫視像新聞", "https://news.rthk.hk/rthk/ch/"],
+      ["Now 新聞", "追蹤港聞、觀看現場片段及專題報道", "https://news.now.com/home/local"],
+      ["香港政府新聞網", "查閱政策公布、政府公報及新聞短片", "https://www.news.gov.hk/chi/"]
+    ]
+  },
+  "DE": {
+    "transit": [
+      ["BVG", "Verbindungen mit U-Bahn, Bus und Tram finden", "https://www.bvg.de/de"],
+      ["S-Bahn Berlin", "Fahrpläne, Baustellen und Störungen im S-Bahn-Netz prüfen", "https://sbahn.berlin/"],
+      ["VBB", "Fahrten zwischen Berlin und Brandenburg planen", "https://www.vbb.de/"]
+    ],
+    "public": [
+      ["ServicePortal Berlin", "Bürgeramtstermine buchen und Unterlagen für Anträge prüfen", "https://service.berlin.de/"],
+      ["Berliner Stadtreinigung", "Abfuhrtermine und den nächsten Recyclinghof finden", "https://www.bsr.de/"],
+      ["Berliner Bibliotheken", "Bücher im Verbundkatalog suchen und Leihfristen verlängern", "https://www.voebb.de/"]
+    ],
+    "culture": [
+      ["Staatliche Museen zu Berlin", "Ausstellungen finden, Öffnungszeiten prüfen und Eintrittskarten buchen", "https://www.smb.museum/home/"],
+      ["Berliner Philharmoniker", "Konzertprogramme entdecken und Karten für die Philharmonie buchen", "https://www.berliner-philharmoniker.de/"],
+      ["Deutsches Theater Berlin", "Den Spielplan durchsuchen und Theaterkarten buchen", "https://www.deutschestheater.de/"]
+    ],
+    "news": [
+      ["Der Tagesspiegel", "Berichte über Berliner Landespolitik und Verkehr lesen", "https://www.tagesspiegel.de/berlin/"],
+      ["Berliner Zeitung", "Reportagen und Nachrichten aus den Berliner Bezirken lesen", "https://www.berliner-zeitung.de/category/berlin"],
+      ["Berlin.de", "Meldungen zu Stadtgeschehen, Verkehr und Veranstaltungen lesen", "https://www.berlin.de/aktuelles/"]
+    ]
+  },
+  "TW": {
+    "transit": [
+      ["臺鐵時刻查詢", "依起訖站和時段查列車班次", "https://www.railway.gov.tw/tra-tip-web/tip/tip001/tip112/gobytime"],
+      ["台灣高鐵", "查詢南北向車次、停靠站與票價", "https://www.thsrc.com.tw/ArticleContent/a3b630bb-1066-4352-a1ef-58c7b4e8ef7c"],
+      ["公路客運即時動態", "用路線編號或站牌查客運到站時間", "https://www.taiwanbus.tw/ebuspage/Default.aspx?lan=C"]
+    ],
+    "public": [
+      ["我的E政府", "依生活事項查找補助與申辦服務", "https://www.gov.tw/"],
+      ["中央氣象署", "查看鄉鎮天氣預報與即時觀測", "https://www.cwa.gov.tw/V8/C/"],
+      ["中華郵政", "追蹤掛號與包裹，試算國內外郵資", "https://www.post.gov.tw/post/internet/Postal/index.jsp"]
+    ],
+    "culture": [
+      ["國立臺灣博物館", "查看四個館區的展覽與參觀資訊", "https://www.ntm.gov.tw/"],
+      ["國家兩廳院", "按日期查音樂會、戲劇與舞蹈場次", "https://npac-ntch.org/zh/?open-global-program-calendar=true"],
+      ["國立公共資訊圖書館", "搜尋紙本館藏與可線上借閱的電子書", "https://www.nlpi.edu.tw/"]
+    ],
+    "news": [
+      ["中央社", "掌握全台即時消息與國際要聞", "https://www.cna.com.tw/"],
+      ["公視新聞網", "收看影音新聞與公共議題的深度報導", "https://news.pts.org.tw/"],
+      ["報導者", "閱讀調查報導、攝影專題與人物故事", "https://www.twreporter.org/"]
+    ]
+  },
+  "SG": {
+    "transit": [
+      ["LTA Journey Planner", "Find a route and compare fares and travel times", "https://www.lta.gov.sg/content/ltagov/en/getting_around/public_transport/plan_your_journey.html"],
+      ["SBS Transit", "Get the SBS Transit app for bus arrivals and service alerts", "https://www.sbstransit.com.sg/service/sbs-transit-app"],
+      ["SimplyGo", "Find concession card services and ticket offices", "https://simplygo.com.sg/"]
+    ],
+    "public": [
+      ["LifeSG", "Find family support schemes and government services", "https://www.life.gov.sg/?section=services-and-tools"],
+      ["Meteorological Service Singapore", "See the two-hour forecast for your neighbourhood", "https://www.weather.gov.sg/weather-forecast-2hrnowcast-2/"],
+      ["Housing & Development Board", "Find services for buying, renting or managing a flat", "https://www.hdb.gov.sg/homepage"]
+    ],
+    "culture": [
+      ["National Library Board", "Search the catalogue and find a nearby library", "https://www.nlb.gov.sg/main/home"],
+      ["Esplanade", "Browse concerts, theatre and free performances", "https://www.esplanade.com/whats-on"],
+      ["National Gallery Singapore", "Explore Singaporean and Southeast Asian art", "https://www.nationalgallery.sg/sg/en.html"]
+    ],
+    "news": [
+      ["CNA", "Follow breaking Singapore news and on-the-ground reports", "https://www.channelnewsasia.com/singapore"],
+      ["The Straits Times", "Read local reporting on housing, schools and politics", "https://www.straitstimes.com/singapore"],
+      ["Lianhe Zaobao", "Read Singapore news and community stories in Chinese", "https://www.zaobao.com.sg/news/singapore"]
+    ]
+  },
+  "SG-ZH": {
+    "transit": [
+      ["陸交局行程規劃", "查巴士和地鐵路線、車資及車程", "https://www.lta.gov.sg/content/ltagov/en/getting_around/public_transport/plan_your_journey.html"],
+      ["新捷運", "下載新捷運應用程式，查看巴士到站時間及服務通告", "https://www.sbstransit.com.sg/service/sbs-transit-app"],
+      ["新易通 SimplyGo", "查找優惠卡服務及售票處地點", "https://simplygo.com.sg/"]
+    ],
+    "public": [
+      ["LifeSG", "查找家庭援助計劃及政府服務", "https://www.life.gov.sg/?section=services-and-tools"],
+      ["新加坡氣象署", "查看各區未來兩小時的天氣預報", "https://www.weather.gov.sg/weather-forecast-2hrnowcast-2/"],
+      ["建屋發展局", "查找購買、租賃及管理組屋的服務", "https://www.hdb.gov.sg/homepage"]
+    ],
+    "culture": [
+      ["國家圖書館管理局", "搜尋館藏及查找鄰近的公共圖書館", "https://www.nlb.gov.sg/main/home"],
+      ["濱海藝術中心", "瀏覽音樂會、劇場節目及免費演出", "https://www.esplanade.com/whats-on"],
+      ["新加坡國家美術館", "認識新加坡及東南亞藝術家的作品", "https://www.nationalgallery.sg/sg/en.html"]
+    ],
+    "news": [
+      ["亞洲新聞台 CNA", "閱讀本地突發新聞及英文現場報道", "https://www.channelnewsasia.com/singapore"],
+      ["海峽時報", "閱讀關於住屋、教育與政治的英文報道", "https://www.straitstimes.com/singapore"],
+      ["聯合早報", "閱讀本地民生與社區動態的華文報道", "https://www.zaobao.com.sg/news/singapore"]
+    ]
+  }
+}

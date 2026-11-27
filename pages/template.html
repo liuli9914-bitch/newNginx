@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="$lang">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f9f6">
+  <title>$city · City Atlas</title>
+  <link rel="icon" type="image/svg+xml" href="$favicon">
+  <style>$styles</style>
+</head>
+<body>
+  $symbols
+  <a href="#directory" class="skip">$skip</a>
+  <header class="masthead">
+    <div class="wrap head-inner">
+      <a class="brand" href="#top" aria-label="City Atlas"><span class="brand-icon">$icon_atlas</span>City Atlas</a>
+      <nav class="head-nav" aria-label="$nav">
+        <a href="#directory" id="browse" class="nav-browse">$directory</a>
+        <button id="saved" class="saved-button" type="button" aria-pressed="false" hidden>$icon_bookmark <span>$saved</span><span id="saved-count" class="num">0</span></button>
+      </nav>
+      <div class="head-time" id="head-time" title="$time" hidden>$icon_clock <span>$city</span><time id="clock"></time></div>
+    </div>
+  </header>
+  <main id="top" class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="panorama" alt="" src="data:image/webp;base64,$hero" width="960" height="320">
+      <div class="hero-content">
+        <p class="location">$icon_pin $location_label <time id="mobile-clock" title="$time" hidden></time></p>
+        <h1 id="hero-title">$title</h1>
+        <form class="search" role="search" id="search" hidden>
+          <label for="query">$icon_search<span class="sr">$search</span></label>
+          <input type="search" id="query" name="q" placeholder="$search" autocomplete="off" spellcheck="false">
+          <kbd aria-hidden="true">/</kbd>
+        </form>
+      </div>
+    </section>
+    <section class="quick" id="quick" aria-labelledby="quick-title">
+      <h2 id="quick-title">$quick</h2>
+      <div class="quick-grid">$quick_links</div>
+    </section>
+    <section class="directory" id="directory" aria-labelledby="list-title">
+      <div class="section-head">
+        <h2><span id="list-title">$directory</span> <span id="count" class="total">$link_count</span></h2>
+        <div class="filters" id="filters" role="group" aria-label="$directory" hidden>
+          <button type="button" value="all" aria-pressed="true">$all</button>$filters
+        </div>
+      </div>
+      <div class="groups">$groups</div>
+      <div id="empty" class="empty" hidden><span class="empty-icon">$icon_search</span><h3>$none</h3><button id="reset" type="button">$clear</button></div>
+      <p class="sr" aria-live="polite" id="status"></p>
+    </section>
+  </main>
+  <footer class="wrap"><span class="foot-brand">$icon_atlas City Atlas</span><span>$footer</span></footer>
+  <script id="strings" type="application/json">$js_strings</script>
+  <script>$javascript</script>
+</body>
+</html>
